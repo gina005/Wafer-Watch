@@ -1,7 +1,103 @@
 {
-  "generated_at": "2026-11-30T07:19:00.223257+00:00",
+  "generated_at": "2026-12-01T01:32:45.228169+00:00",
   "note": "Live data from scripts/fetch_news.py",
   "articles": [
+    {
+      "id": "466a4abf63",
+      "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/",
+      "date": "2026-11-30",
+      "category": "Supply Chain",
+      "companies": [
+        "SK Hynix"
+      ],
+      "summary": "Researchers at imec and SK hynix America published \u201cCoarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints.\u201d Abstract excerpt \u201cThe growing mismatch between GPU compute throughput and achievable memory bandwidth has made 2.5-D memory integration a critical bottleneck for future high-performance systems. In this work, we analyze dense TSV integration and..."
+    },
+    {
+      "id": "eaed78c256",
+      "title": "Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography/",
+      "date": "2026-11-30",
+      "category": "Fabrication",
+      "companies": [],
+      "summary": "Researchers at the University of Hyogo\u2018s LASTI, Center for EUV Lithography, NewSUBARU Synchrotron Radiation Facility published \u201cOptical study of beyond EUV mask and mirrors.\u201d Abstract Excerpt \u201cWe investigate nitride-based BEUV optics to control kinetic roughness during gas-reactive deposition and identify a promising BEUV mask to improve optical performance.\u201d Find the technical paper here. 2026. Naoki..."
+    },
+    {
+      "id": "1e2eadc652",
+      "title": "Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control/",
+      "date": "2026-11-30",
+      "category": "Fabrication",
+      "companies": [],
+      "summary": "Researchers at Korea Institute of Machinery and Materials (KIMM), Hanyang University, Sungkyunkwan University et al. published \u201cThickness-Programmable Opto-Memristive Dynamics in 6-In Wafer-Scale Atomic-Layer-Controlled WS2 for Reservoir Computing.\u201d Abstract Excerpt \u201cNeuromorphic optoelectronic hardware requires 2D channels whose thickness, and therefore band structure, is reproducible across an entire wafer, yet\u2026"
+    },
+    {
+      "id": "06eeee1731",
+      "title": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm/",
+      "date": "2026-11-30",
+      "category": "Fabrication",
+      "companies": [
+        "Analog Devices"
+      ],
+      "summary": "Researchers at MIT, Analog Devices, and IBM Research published \u201cSLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization.\u201d Abstract excerpt \u201cAnalog integrated circuit (IC) design is a multi-turn, simulator-grounded engineering task that demands iterative reasoning over coupled performance tradeoffs, yet proprietary process design kits (PDKs) make hosted large language model workflows\u2026"
+    },
+    {
+      "id": "e97d39a944",
+      "title": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/",
+      "date": "2026-11-30",
+      "category": "Fabrication",
+      "companies": [],
+      "summary": "Researchers at the Max Planck Institute of Microstructure Physics published \u201cIntegration of Mott neurons and spintronic memories for event-driven spiking neural networks.\u201d Abstract Excerpt \u201cSpiking neural networks provide energy-efficient, event-driven computing, but separating volatile neuronal dynamics from non-volatile memory imposes costly signal transfer and conversion."
+    },
+    {
+      "id": "3e3f7f2a03",
+      "title": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec/",
+      "date": "2026-11-30",
+      "category": "Fabrication",
+      "companies": [],
+      "summary": "Researchers at imec published \u201cChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory.\u201d Abstract Excerpt \u201cRegister-transfer level (RTL) code must be both functionally correct and physically efficient in timing, area, and energy, yet LLM-based RTL agents draft plausible designs without being able to certify correctness or reliably guide repair. We present ChipArc, an..."
+    },
+    {
+      "id": "6a0cee8648",
+      "title": "Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google/",
+      "date": "2026-11-30",
+      "category": "Supply Chain",
+      "companies": [],
+      "summary": "Researchers at ETH Zurich and Google published \u201cECClipse: Eclipsing On-Die ECC for Rowhammer Characterization on DDR5.\u201d Abstract Excerpt \u201cRowhammer has been threatening system security for more than a decade. Designing secure mitigations requires understanding how susceptible the underlying DRAM substrate is to Rowhammer. However, the susceptibility of the latest DDR5 devices remains unknown because on-die..."
+    },
+    {
+      "id": "7818eef855",
+      "title": "Strategic Challenges And Options For Nvidia",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/strategic-challenges-and-options-for-nvidia/",
+      "date": "2026-11-30",
+      "category": "Fabrication",
+      "companies": [
+        "Nvidia"
+      ],
+      "summary": "Jensen is back. Now what? The post Strategic Challenges And Options For Nvidia appeared first on Semiconductor Engineering ."
+    },
+    {
+      "id": "1734cab3c1",
+      "title": "Balancing Customization And Standardization In RISC-V Designs",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/balancing-customization-and-standardization-in-risc-v-designs/",
+      "date": "2026-11-30",
+      "category": "Fabrication",
+      "companies": [],
+      "summary": "Unique instructions promise differentiation, but rigid kernels and fragmented toolchains can trap users. The post Balancing Customization And Standardization In RISC-V Designs appeared first on Semiconductor Engineering ."
+    },
     {
       "id": "f2826d4982",
       "title": "Microsoft Foundry Adds an Optimization Loop for Production Agents - infoq.com",
@@ -1996,102 +2092,6 @@
       "category": "Fabrication",
       "companies": [],
       "summary": "Cramer Urges Congress to Codify Trump Chip Export Rules Wisevoter"
-    },
-    {
-      "id": "3e0c368e9b",
-      "title": "Singapore Addresses US Nvidia Chip Export Controls and Server Halt Reports - Head Topics",
-      "source": "Google News - Chip Policy",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON3c4ZC12dmRDSEc0TXlaSWJITmRGa1JGdkdSY1k4bnlDaExMbG94SXhIeEhQZE56SDlKOGJvc3dSdjZUT0k2cjE5ZzYtb1czbkNibTdkS09lRjlPU0w0U0FZS1hib205REVidkc1SE9ZNU1KT0NBNVdzWXYyVFUxLXM5ODRmQnNzNWttXzdDcU1EbTB6T3dPMEtR?oc=5",
-      "date": "2026-11-27",
-      "category": "Policy",
-      "companies": [
-        "Nvidia"
-      ],
-      "summary": "Singapore Addresses US Nvidia Chip Export Controls and Server Halt Reports Head Topics"
-    },
-    {
-      "id": "347d7e5457",
-      "title": "Beyond the AI Boom: How US Chip Export Controls Are Reshaping Singapore's Semiconductor Business - Business News This Week",
-      "source": "Google News - Chip Policy",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbjgyMnV5ZFJyQ2tYbWpGcnE3UEEzd3JHclJqVWxNcDJKV2l0VHNha0xlOHFkeENRWWZTNFdMT1k1Yk1OY05rVjZOdUZHTWtCblBWdHJKX3dJMEdEUkJMcHNtQllNNlhwWF9Rb1VTSW1KNmpaYmlweHFLT0lsZHVvV1lGZVdSVHllV0R5alZiSjV2N3BUbGhha0xvQUxzb2M3TEE1UzgwTDdLNkpfM3RLMnctMk1oWWlKOElrOEgwUW1YY05qMElBOWhSRTNuWk56XzFsU1ZB?oc=5",
-      "date": "2026-11-27",
-      "category": "Policy",
-      "companies": [],
-      "summary": "Beyond the AI Boom: How US Chip Export Controls Are Reshaping Singapore's Semiconductor Business Business News This Week"
-    },
-    {
-      "id": "5e3ae6947c",
-      "title": "Why are NVDA shares under pressure? Nvidia stock falls as Blackwell AI chips surface at Shanghai data cent - The Economic Times",
-      "source": "Google News - Chip Policy",
-      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNMW43UEZVVjdTeGM1cklMdkJrN20xVy1uQWIwNFFtTS1lcHg2T041TmhCMUY1Yl9aWmVxRFJNbXl1TEFQZmFMMHM4TzlmOGpRYnc5cHFBbFhJMjI0aDBOYnlSTDMwTmlTZ3JBeG9zSkphSjhKZDVPLUptNEZROWNsYXBla19Zek9kbElhdzJ2TDNzZzh3cUI1WTM3cUFYVHc1STItTXV2bXdmTFVUSFJuUDd4REozc1lURWU2SHNEdGhlTFYyblBEUE5vRnY1YVVpQ1Z2X2xqc0p4WGl1QkVfMC1fNmlFcDNXLWN2V20zbV90cHM5eEVLakg2NlFHU0o4YWd1RlhiS3djSjhWc1N1N2hhVDItQmw1T2N2N2g0R3hXc2V4OEFtTE1lcnRldGl0RnI2SmRoTXN0LWd1UzRSeUF2V2JRNmlzTmNReV9oSVRCZ2Yx0gHaAkFVX3lxTFAxbkpLTU90N2E4LThqQURBSFgySDlackNOaXV3ZExLcnBhZl84Ui1JWnlqV3dLaG9VTVBKdlgzN256UU16VThRWFc5VlZELXdqWldBSERrSXJScDNmSUFnMTZfbmpXWGNwZjNGT2tWaU5YUkZKb3dKakhiNExnYUs3YkNwWTlQZ0lOcHhydEFxT1laSlV0M0thYTVQM0lnakpxUTRmQW0wbjRnWDFNdjdLT1A3MUxkZWZSQkxTOUdWZ0R1SDc3Q25sQ04yX3I4YlIyellJeGRFUFpzTlpiWkh4b01IUXlhNWhnZl8xM1lLUlZ3Uy1EZ1UyRmpQR3VaV01oTER5VzRMczB3S2lXc0VyMFhHZ3VUWE9CVWY3RzlLYnZEYU5tcWloZzVtMDhid1dPWTYycVVRWU9SbG5qcG5qS3QxUnAwZE1KZXIzRWxJMWo5dnZVbFIwZ0E?oc=5",
-      "date": "2026-11-27",
-      "category": "Chip Design",
-      "companies": [
-        "Nvidia"
-      ],
-      "summary": "Why are NVDA shares under pressure? Nvidia stock falls as Blackwell AI chips surface at Shanghai data cent The Economic Times"
-    },
-    {
-      "id": "c3de300de6",
-      "title": "U.S.-based Chinese-owned firms bypass AI chip export controls via Southeast Asian hubs - PravdaReport",
-      "source": "Google News - Chip Policy",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWElBWkJlTDRNYkw1WFkwZGhVMjkycm44dmtOeGR5X1FHZ3dSRU5yWVRJNmtCU181a25iRXpvRkdobEFBRUJOUGNrb3lPTW5BNW0wblN3VFBsd2tmWW15THpHc0xQOTBrekZhMnJ3dlFZaDJ4bHN3NzhtV0JEa01YOWVkYi1ybFBUdUgyYmthbFpnQTJV?oc=5",
-      "date": "2026-11-27",
-      "category": "Policy",
-      "companies": [],
-      "summary": "U.S.-based Chinese-owned firms bypass AI chip export controls via Southeast Asian hubs PravdaReport"
-    },
-    {
-      "id": "b8ccf0ada8",
-      "title": "Singapore AI Hub Plans Face Pressure as US Tightens NVIDIA Chip Export Rules - Analytics Insight",
-      "source": "Google News - Chip Policy",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT1Rxc0xBcU8zVENjWmdncFZ2am85UDFIMk93TU03Y0c0SDJpQlV4ZFlUQ1JhTFRSdlZVNUtNNTVGWnRjaXcyS2h4YmZqNzlPTDRoUzRyRDJEYWMxWmxackFIb3hmVjdRdjZ2XzZtYjdIU0l0Q3hlSFZidXNUNHE3SXR1VWFlcXVTZUM2TVBqemQ1NnIyTGE2cEZRdmJwZUFfS3hJLVpNbG9YcVhjYmQ3TjRHWUbSAcIBQVVfeXFMTnhnNTllZkFQSC00dmgzMlFtWGdOSUJob0liUjJreE1YeHJYYzlvczRERUdtRDBkSGRNWHBjR0RqX3lUeEhkcFljZzR1cVN1aGVKdG93WEtEaEJMSEsxLUNSbEhIZk95WTFWOG9YNHZPeXNNUjZuTVlsWFBUTEIxSlFuUGFUdkJ1ZHhubTdTX3hsd0pqWGotWjdmQWZia2pKa1ZSYVdLMUdIRVd0amNGQ2hKa1doRG96RHRVclhuOEFKeXc?oc=5",
-      "date": "2026-11-27",
-      "category": "Fabrication",
-      "companies": [
-        "Nvidia"
-      ],
-      "summary": "Singapore AI Hub Plans Face Pressure as US Tightens NVIDIA Chip Export Rules Analytics Insight"
-    },
-    {
-      "id": "6272651645",
-      "title": "AI for chip design: A creative endeavor worth the hype? - SDxCentral",
-      "source": "Google News - EDA & Chip Design",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSTM0bTBTWFc1SDV4ZmtvcklJLTZwT0Y5SUhXWEpOQlp4N2F0cWhieWdlRTItb0lsSlpxcS1Pc3AwUDkybnZOYWtSaWdoNk9RX2N3bmRJZXF4dlYzV3BSOVdyY2d4cnNJYWo0NjNoUUlMMWVfSWhCWURNM3J5NzAzZEJibUNkbkpPR2dOTFhaSDh5Nl9m?oc=5",
-      "date": "2026-11-27",
-      "category": "Chip Design",
-      "companies": [],
-      "summary": "AI for chip design: A creative endeavor worth the hype? SDxCentral"
-    },
-    {
-      "id": "6f366b387c",
-      "title": "Huawei's Tau EDA fixes China's real chip design weakness \u2014 tools that never worked together - digitimes",
-      "source": "Google News - EDA & Chip Design",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcnFITHQzR2dISExKUFQ3OTh2b19za0dHRjRkRXVCbFFFRmx3UWpwM0tIeTBfdVMzMnZOUVh6VzNLSUNRaWJLTXFnNXIxSUh5cERNZEtfb0VsTjlQR1pmZ09zY3FNTGVxSXRaeHppY1ZzcjVIdXozVVk5U2tvR1J0dm9hTEdlNnRrYzA0?oc=5",
-      "date": "2026-11-27",
-      "category": "EDA",
-      "companies": [],
-      "summary": "Huawei's Tau EDA fixes China's real chip design weakness \u2014 tools that never worked together digitimes"
-    },
-    {
-      "id": "8f11c0de70",
-      "title": "Huawei Advances AI Semiconductor Trio Amid U.S. Sanctions - \uc870\uc120\uc77c\ubcf4",
-      "source": "Google News - EDA & Chip Design",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGw2ZEdLeHQzUzZiUnlXc1FWX19yS1ktNVR6bWRtcE1HUW5YVGdBNUh1RmpzNzd0T2RsakVBMXNUNlBoOE1pOFY3SW5vWFNsZ1pITUFtZ05ucldNRFY5TlJrTmxrQTFZVnh4c0VibnBVMVZOVTdMa1FYWmY5QWVqT3NBREYtTzlr?oc=5",
-      "date": "2026-11-27",
-      "category": "Policy",
-      "companies": [],
-      "summary": "Huawei Advances AI Semiconductor Trio Amid U.S. Sanctions \uc870\uc120\uc77c\ubcf4"
-    },
-    {
-      "id": "1707ccf721",
-      "title": "Huawei Unveils Homegrown EDA Tools To Overcome US Chip Curbs - Dataconomy",
-      "source": "Google News - EDA & Chip Design",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONGlrQkJlRUdWV2RBVTlZSnFIWl9JWng5TVVxcnNaNGRuMjBHMWJ4R1Nza0xGWVQ3MmNPLTB1RW5oWWdqTjFSSUFfYVFMSVRkX0JTdXppcGJEV0g2SXF0S0xzNF9FRmQtVmxyR29TcS05eHg1V1I5VFFhUHN6Q1dMTnVJVVBDNzNJNHdwZk9HdmJZRGp5NlEzb3Zqcw?oc=5",
-      "date": "2026-11-27",
-      "category": "EDA",
-      "companies": [],
-      "summary": "Huawei Unveils Homegrown EDA Tools To Overcome US Chip Curbs Dataconomy"
     }
   ]
 }
