@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T06:45:18.497166+00:00",
+  "generated_at": "2026-12-06T20:08:40.683317+00:00",
   "note": "Live data from scripts/build_digest.py",
   "weekly_summary": "This week's coverage skewed toward fabrication news, with Nvidia, TSMC, Intel appearing most frequently across 200 tracked articles.",
   "category_counts": [
     {
       "category": "Fabrication",
-      "count": 133
+      "count": 120
     },
     {
       "category": "Policy",
-      "count": 32
+      "count": 43
     },
     {
       "category": "Chip Design",
@@ -17,11 +17,11 @@
     },
     {
       "category": "Supply Chain",
-      "count": 12
+      "count": 13
     },
     {
       "category": "EDA",
-      "count": 3
+      "count": 4
     },
     {
       "category": "M&A",
@@ -31,7 +31,7 @@
   "company_mentions": [
     {
       "company": "Nvidia",
-      "count": 35
+      "count": 38
     },
     {
       "company": "TSMC",
@@ -39,30 +39,26 @@
     },
     {
       "company": "Intel",
-      "count": 12
-    },
-    {
-      "company": "Micron",
-      "count": 5
+      "count": 11
     },
     {
       "company": "Samsung",
-      "count": 4
+      "count": 5
     },
     {
       "company": "ASML",
-      "count": 3
+      "count": 4
     },
     {
-      "company": "AMD",
+      "company": "Micron",
+      "count": 4
+    },
+    {
+      "company": "Cadence",
       "count": 3
     }
   ],
   "sentiment_trend": [
-    {
-      "week": "Dec 04",
-      "score": 0.03
-    },
     {
       "week": "Dec 05",
       "score": -0.01
@@ -74,33 +70,37 @@
     {
       "week": "Dec 06",
       "score": -0.06
+    },
+    {
+      "week": "Dec 06",
+      "score": -0.12
     }
   ],
   "sentiment_by_category": [
     {
       "category": "Fabrication",
-      "score": -0.02,
-      "count": 133
+      "score": -0.06,
+      "count": 120
     },
     {
       "category": "Policy",
-      "score": -0.28,
-      "count": 32
+      "score": -0.35,
+      "count": 43
     },
     {
       "category": "Chip Design",
-      "score": 0.0,
+      "score": -0.06,
       "count": 18
     },
     {
       "category": "Supply Chain",
-      "score": -0.17,
-      "count": 12
+      "score": -0.23,
+      "count": 13
     },
     {
       "category": "EDA",
-      "score": 0.67,
-      "count": 3
+      "score": 0.75,
+      "count": 4
     },
     {
       "category": "M&A",
