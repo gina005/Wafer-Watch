@@ -1,68 +1,64 @@
 {
-  "generated_at": "2026-12-07T07:16:01.080844+00:00",
+  "generated_at": "2026-12-08T01:38:49.339658+00:00",
   "note": "Live data from scripts/build_digest.py",
-  "weekly_summary": "This week's coverage skewed toward fabrication news, with Nvidia, TSMC, Samsung appearing most frequently across 200 tracked articles.",
+  "weekly_summary": "This week's coverage skewed toward fabrication news, with Nvidia, Samsung, TSMC appearing most frequently across 200 tracked articles.",
   "category_counts": [
     {
       "category": "Fabrication",
-      "count": 109
+      "count": 116
     },
     {
       "category": "Policy",
-      "count": 44
+      "count": 39
     },
     {
       "category": "Supply Chain",
-      "count": 20
+      "count": 17
     },
     {
       "category": "Chip Design",
-      "count": 20
+      "count": 17
     },
     {
       "category": "EDA",
-      "count": 6
+      "count": 8
     },
     {
       "category": "M&A",
-      "count": 1
+      "count": 3
     }
   ],
   "company_mentions": [
     {
       "company": "Nvidia",
-      "count": 28
-    },
-    {
-      "company": "TSMC",
-      "count": 16
+      "count": 23
     },
     {
       "company": "Samsung",
-      "count": 15
+      "count": 12
     },
     {
-      "company": "Intel",
-      "count": 5
+      "company": "TSMC",
+      "count": 11
     },
     {
       "company": "SK Hynix",
-      "count": 3
+      "count": 7
     },
     {
-      "company": "Cadence",
-      "count": 3
+      "company": "AMD",
+      "count": 4
     },
     {
       "company": "ASML",
-      "count": 2
+      "count": 3
+    },
+    {
+      "company": "Intel",
+      "count": 3
     }
   ],
   "sentiment_trend": [
-    {
-      "week": "Dec 05",
-      "score": -0.06
-    },
     {
       "week": "Dec 06",
       "score": -0.06
@@ -74,38 +70,42 @@
     {
       "week": "Dec 07",
       "score": -0.03
+    },
+    {
+      "week": "Dec 08",
+      "score": 0.05
     }
   ],
   "sentiment_by_category": [
     {
       "category": "Fabrication",
-      "score": 0.09,
-      "count": 109
+      "score": 0.13,
+      "count": 116
     },
     {
       "category": "Policy",
-      "score": -0.23,
-      "count": 44
+      "score": -0.08,
+      "count": 39
     },
     {
       "category": "Supply Chain",
-      "score": -0.35,
-      "count": 20
+      "score": -0.47,
+      "count": 17
     },
     {
       "category": "Chip Design",
-      "score": -0.05,
-      "count": 20
+      "score": 0.12,
+      "count": 17
     },
     {
       "category": "EDA",
       "score": 0.5,
-      "count": 6
+      "count": 8
     },
     {
       "category": "M&A",
       "score": 0.0,
-      "count": 1
+      "count": 3
     }
   ]
 }
