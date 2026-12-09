@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-08T17:56:02.041306+00:00",
+  "generated_at": "2026-12-09T03:31:32.102367+00:00",
   "note": "Live data from scripts/build_digest.py",
   "weekly_summary": "This week's coverage skewed toward fabrication news, with Nvidia, TSMC, Synopsys appearing most frequently across 200 tracked articles.",
   "category_counts": [
     {
       "category": "Fabrication",
-      "count": 104
+      "count": 96
     },
     {
       "category": "Policy",
-      "count": 46
+      "count": 44
+    },
+    {
+      "category": "Supply Chain",
+      "count": 25
     },
     {
       "category": "Chip Design",
       "count": 24
     },
     {
-      "category": "Supply Chain",
-      "count": 18
-    },
-    {
       "category": "EDA",
-      "count": 6
+      "count": 9
     },
     {
       "category": "M&A",
@@ -31,7 +31,7 @@
   "company_mentions": [
     {
       "company": "Nvidia",
-      "count": 27
+      "count": 25
     },
     {
       "company": "TSMC",
@@ -39,30 +39,26 @@
     },
     {
       "company": "Synopsys",
-      "count": 5
-    },
-    {
-      "company": "AMD",
-      "count": 4
+      "count": 9
     },
     {
       "company": "SK Hynix",
       "count": 3
     },
     {
-      "company": "Intel",
+      "company": "Samsung",
       "count": 2
     },
     {
-      "company": "Micron",
+      "company": "ASML",
+      "count": 2
+    },
+    {
+      "company": "Applied Materials",
       "count": 2
     }
   ],
   "sentiment_trend": [
-    {
-      "week": "Dec 06",
-      "score": -0.12
-    },
     {
       "week": "Dec 07",
       "score": -0.03
@@ -74,33 +70,37 @@
     {
       "week": "Dec 08",
       "score": 0.04
+    },
+    {
+      "week": "Dec 09",
+      "score": 0.03
     }
   ],
   "sentiment_by_category": [
     {
       "category": "Fabrication",
-      "score": 0.18,
-      "count": 104
+      "score": 0.2,
+      "count": 96
     },
     {
       "category": "Policy",
-      "score": -0.07,
-      "count": 46
-    },
-    {
-      "category": "Chip Design",
-      "score": 0.17,
-      "count": 24
+      "score": -0.05,
+      "count": 44
     },
     {
       "category": "Supply Chain",
-      "score": -0.67,
-      "count": 18
+      "score": -0.64,
+      "count": 25
+    },
+    {
+      "category": "Chip Design",
+      "score": 0.12,
+      "count": 24
     },
     {
       "category": "EDA",
-      "score": 0.17,
-      "count": 6
+      "score": 0.11,
+      "count": 9
     },
     {
       "category": "M&A",
