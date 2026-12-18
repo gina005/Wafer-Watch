@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-17T21:54:40.389910+00:00",
+  "generated_at": "2026-12-18T04:43:39.937757+00:00",
   "note": "Live data from scripts/build_digest.py",
   "weekly_summary": "This week's coverage skewed toward fabrication news, with Nvidia, TSMC, Micron appearing most frequently across 200 tracked articles.",
   "category_counts": [
     {
       "category": "Fabrication",
-      "count": 131
+      "count": 123
     },
     {
       "category": "Policy",
-      "count": 37
+      "count": 41
     },
     {
       "category": "Chip Design",
-      "count": 17
+      "count": 21
     },
     {
       "category": "Supply Chain",
@@ -31,23 +31,23 @@
     },
     {
       "company": "TSMC",
-      "count": 23
+      "count": 19
     },
     {
       "company": "Micron",
-      "count": 13
+      "count": 15
     },
     {
       "company": "Samsung",
-      "count": 9
-    },
-    {
-      "company": "Intel",
-      "count": 5
+      "count": 7
     },
     {
       "company": "AMD",
-      "count": 5
+      "count": 4
+    },
+    {
+      "company": "Intel",
+      "count": 4
     },
     {
       "company": "ASML",
@@ -56,10 +56,6 @@
   ],
   "sentiment_trend": [
     {
-      "week": "Dec 16",
-      "score": 0.09
-    },
-    {
       "week": "Dec 17",
       "score": 0.04
     },
@@ -70,27 +66,31 @@
     {
       "week": "Dec 17",
       "score": 0.04
+    },
+    {
+      "week": "Dec 18",
+      "score": 0.06
     }
   ],
   "sentiment_by_category": [
     {
       "category": "Fabrication",
-      "score": 0.1,
-      "count": 131
+      "score": 0.12,
+      "count": 123
     },
     {
       "category": "Policy",
-      "score": -0.16,
-      "count": 37
+      "score": -0.12,
+      "count": 41
     },
     {
       "category": "Chip Design",
-      "score": 0.18,
-      "count": 17
+      "score": 0.14,
+      "count": 21
     },
     {
       "category": "Supply Chain",
-      "score": -0.15,
+      "score": -0.08,
       "count": 13
     },
     {
