@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-19T16:47:22.257184+00:00",
+  "generated_at": "2026-12-19T21:01:22.822031+00:00",
   "note": "Live data from scripts/build_digest.py",
   "weekly_summary": "This week's coverage skewed toward fabrication news, with Nvidia, Micron, Intel appearing most frequently across 200 tracked articles.",
   "category_counts": [
     {
       "category": "Fabrication",
-      "count": 109
+      "count": 106
     },
     {
       "category": "Chip Design",
-      "count": 39
+      "count": 40
     },
     {
       "category": "Policy",
-      "count": 27
+      "count": 28
     },
     {
       "category": "Supply Chain",
-      "count": 21
+      "count": 22
     },
     {
       "category": "EDA",
@@ -50,20 +50,16 @@
       "count": 5
     },
     {
-      "company": "Cadence",
+      "company": "SK Hynix",
       "count": 2
     },
     {
-      "company": "SK Hynix",
+      "company": "Cadence",
       "count": 2
     }
   ],
   "sentiment_trend": [
     {
-      "week": "Dec 18",
-      "score": 0.04
-    },
-    {
       "week": "Dec 19",
       "score": 0.04
     },
@@ -74,28 +70,32 @@
     {
       "week": "Dec 19",
       "score": 0.06
+    },
+    {
+      "week": "Dec 19",
+      "score": 0.05
     }
   ],
   "sentiment_by_category": [
     {
       "category": "Fabrication",
-      "score": 0.09,
-      "count": 109
+      "score": 0.1,
+      "count": 106
     },
     {
       "category": "Chip Design",
-      "score": 0.31,
-      "count": 39
+      "score": 0.3,
+      "count": 40
     },
     {
       "category": "Policy",
       "score": -0.04,
-      "count": 27
+      "count": 28
     },
     {
       "category": "Supply Chain",
-      "score": -0.38,
-      "count": 21
+      "score": -0.5,
+      "count": 22
     },
     {
       "category": "EDA",
