@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-19T04:36:11.810572+00:00",
+  "generated_at": "2026-12-19T11:43:17.913902+00:00",
   "note": "Live data from scripts/build_digest.py",
   "weekly_summary": "This week's coverage skewed toward fabrication news, with Nvidia, Micron, Intel appearing most frequently across 200 tracked articles.",
   "category_counts": [
     {
       "category": "Fabrication",
-      "count": 112
+      "count": 111
     },
     {
       "category": "Chip Design",
-      "count": 33
+      "count": 37
     },
     {
       "category": "Policy",
-      "count": 26
+      "count": 28
     },
     {
       "category": "Supply Chain",
-      "count": 23
+      "count": 18
     },
     {
       "category": "EDA",
@@ -31,27 +31,27 @@
   "company_mentions": [
     {
       "company": "Nvidia",
-      "count": 20
+      "count": 22
     },
     {
       "company": "Micron",
-      "count": 16
+      "count": 14
     },
     {
       "company": "Intel",
-      "count": 8
-    },
-    {
-      "company": "TSMC",
-      "count": 8
+      "count": 6
     },
     {
       "company": "Samsung",
-      "count": 7
+      "count": 5
     },
     {
-      "company": "AMD",
-      "count": 3
+      "company": "TSMC",
+      "count": 5
+    },
+    {
+      "company": "SK Hynix",
+      "count": 2
     },
     {
       "company": "Cadence",
@@ -59,10 +59,6 @@
     }
   ],
   "sentiment_trend": [
-    {
-      "week": "Dec 18",
-      "score": 0.06
-    },
     {
       "week": "Dec 18",
       "score": 0.05
@@ -74,28 +70,32 @@
     {
       "week": "Dec 19",
       "score": 0.04
+    },
+    {
+      "week": "Dec 19",
+      "score": 0.06
     }
   ],
   "sentiment_by_category": [
     {
       "category": "Fabrication",
-      "score": 0.1,
-      "count": 112
+      "score": 0.11,
+      "count": 111
     },
     {
       "category": "Chip Design",
-      "score": 0.15,
-      "count": 33
+      "score": 0.27,
+      "count": 37
     },
     {
       "category": "Policy",
-      "score": -0.04,
-      "count": 26
+      "score": -0.07,
+      "count": 28
     },
     {
       "category": "Supply Chain",
-      "score": -0.26,
-      "count": 23
+      "score": -0.44,
+      "count": 18
     },
     {
       "category": "EDA",
