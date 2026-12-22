@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-21T14:41:16.726992+00:00",
+  "generated_at": "2026-12-22T00:15:01.879575+00:00",
   "note": "Live data from scripts/build_digest.py",
-  "weekly_summary": "This week's coverage skewed toward fabrication news, with Nvidia, TSMC, ASML appearing most frequently across 200 tracked articles.",
+  "weekly_summary": "This week's coverage skewed toward fabrication news, with Nvidia, TSMC, Samsung appearing most frequently across 200 tracked articles.",
   "category_counts": [
     {
       "category": "Fabrication",
-      "count": 92
+      "count": 99
     },
     {
       "category": "Policy",
-      "count": 77
+      "count": 70
     },
     {
       "category": "Chip Design",
@@ -27,34 +27,34 @@
   "company_mentions": [
     {
       "company": "Nvidia",
-      "count": 42
+      "count": 26
     },
     {
       "company": "TSMC",
-      "count": 6
-    },
-    {
-      "company": "ASML",
-      "count": 1
-    },
-    {
-      "company": "Qualcomm",
-      "count": 1
-    },
-    {
-      "company": "AMD",
-      "count": 1
+      "count": 7
     },
     {
       "company": "Samsung",
-      "count": 1
+      "count": 3
+    },
+    {
+      "company": "Intel",
+      "count": 3
+    },
+    {
+      "company": "ASML",
+      "count": 2
+    },
+    {
+      "company": "Micron",
+      "count": 2
+    },
+    {
+      "company": "SK Hynix",
+      "count": 2
     }
   ],
   "sentiment_trend": [
-    {
-      "week": "Dec 20",
-      "score": 0.12
-    },
     {
       "week": "Dec 20",
       "score": 0.09
@@ -66,22 +66,26 @@
     {
       "week": "Dec 21",
       "score": 0.03
+    },
+    {
+      "week": "Dec 22",
+      "score": -0.03
     }
   ],
   "sentiment_by_category": [
     {
       "category": "Fabrication",
-      "score": 0.1,
-      "count": 92
+      "score": 0.05,
+      "count": 99
     },
     {
       "category": "Policy",
-      "score": -0.08,
-      "count": 77
+      "score": -0.19,
+      "count": 70
     },
     {
       "category": "Chip Design",
-      "score": 0.09,
+      "score": 0.13,
       "count": 23
     },
     {
