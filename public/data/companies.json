@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:56:22.781933+00:00",
+  "generated_at": "2026-12-25T12:48:52.135374+00:00",
   "note": "priceHistory, change30d, and financials are refreshed by scripts/fetch_prices.py. sector, focus, segmentRevenue, rdSpendPctRevenue, capexTrend, and supplyChain are manually curated from each company's public filings/investor materials and preserved across pipeline runs.",
   "companies": [
     {
@@ -8,7 +8,6 @@
       "sector": "Foundry",
       "focus": "Leading-edge logic foundry; 2nm ramp, US fab expansion",
       "priceHistory": [
-        411.02,
         409.71,
         413.6,
         416.53,
@@ -97,9 +96,10 @@
         355.06,
         358.04,
         347.09,
-        349.85
+        349.85,
+        348.11
       ],
-      "change30d": -3.5,
+      "change30d": -0.0,
       "segmentRevenue": [
         {
           "segment": "HPC",
@@ -142,7 +142,6 @@
       },
       "researchNote": "FY2025 full-year (calendar year, ended Dec 2025), from TSMC's 4Q25 management report: revenue $122.42B, up 35.9% YoY, with HPC (58%) and Automotive (both +34% YoY) leading growth. R&D% is FY2025 R&D expense ($7.91B) / FY2025 revenue ($122.42B) = 6.46%, rounded to 6.5%. Capex 'rising' reflects actual 2025 capex of $40.9B stepping up further to $52-56B guided for 2026 (a ~30% increase, raising capital intensity to ~36% of sales).",
       "priceDates": [
-        "2026-08-18",
         "2026-08-19",
         "2026-08-20",
         "2026-08-21",
@@ -231,17 +230,18 @@
         "2026-12-18",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "financials": {
-        "marketCapUSD": 1814487629824,
-        "peRatio": 22.673363,
+        "marketCapUSD": 1805463060480,
+        "peRatio": 22.560595,
         "week52Low": 298.52,
         "week52High": 487.47,
-        "avgVolume": 14276946,
-        "currentVolume": 8077896,
+        "avgVolume": 14218269,
+        "currentVolume": 4008874,
         "beta": 1.236,
-        "dividendYield": 1.13
+        "dividendYield": 1.16
       }
     },
     {
@@ -250,7 +250,6 @@
       "sector": "Fabless / Accelerators",
       "focus": "AI GPUs, Rubin architecture, CoWoS packaging demand",
       "priceHistory": [
-        219.14,
         216.97,
         216.26,
         214.14,
@@ -339,9 +338,10 @@
         141.22,
         141.44,
         134.93,
-        140.81
+        140.81,
+        141.83
       ],
-      "change30d": -14.6,
+      "change30d": -8.6,
       "segmentRevenue": [
         {
           "segment": "Data Center",
@@ -380,7 +380,6 @@
       },
       "researchNote": "Nvidia's fiscal year ends in late January, so 'most recent full fiscal year' as of July 2026 is FY2026 (ended Jan 25, 2026), not FY2025 (ended Jan 2025) used previously. FY2026 full-year: Data Center $193.74B, Gaming $16.04B, Pro Vis $3.19B, Automotive $2.35B, OEM & Other $0.62B, of $215.9B total revenue (up 65% YoY). R&D% is FY2026 R&D expense ($18.497B) / revenue = 8.57%, rounded to 8.6%. 'Customers' means major buyers of Nvidia systems (hyperscalers), not a formal reported segment. Capex trend refers to Nvidia's own (comparatively small, since fabless) capital spending on infrastructure \u2014 flagged lower-confidence than the R&D/segment figures, not independently re-verified for this update.",
       "priceDates": [
-        "2026-08-18",
         "2026-08-19",
         "2026-08-20",
         "2026-08-21",
@@ -469,17 +468,18 @@
         "2026-12-18",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "financials": {
-        "marketCapUSD": 3379439861760,
-        "peRatio": 15.124597,
+        "marketCapUSD": 3403919917056,
+        "peRatio": 15.234157,
         "week52Low": 118.25,
         "week52High": 243.37,
-        "avgVolume": 232216390,
-        "currentVolume": 196558036,
+        "avgVolume": 232675095,
+        "currentVolume": 116821516,
         "beta": 2.318,
-        "dividendYield": 0.73
+        "dividendYield": 0.71
       }
     },
     {
@@ -488,7 +488,6 @@
       "sector": "Equipment",
       "focus": "EUV and High-NA lithography systems",
       "priceHistory": [
-        1800.6,
         1749.42,
         1748.0,
         1761.44,
@@ -577,9 +576,10 @@
         1434.43,
         1408.56,
         1350.0,
-        1365.01
+        1365.01,
+        1344.54
       ],
-      "change30d": -1.4,
+      "change30d": 0.6,
       "segmentRevenue": [
         {
           "segment": "DUV Systems",
@@ -613,7 +613,6 @@
       },
       "researchNote": "FY2025 full-year (calendar year, ended Dec 2025): EUV system sales \u20ac11.6B (+39% YoY), DUV system sales \u20ac12.0B (-6% YoY), Installed Base Management \u20ac8.2B (+26% YoY), of \u20ac32.7B total net sales (+16% YoY). Note EUV overtook DUV in dollar terms for the first time in this dataset. R&D% is FY2025 R&D costs (\u20ac4.7B) / net sales = 14.4%. ASML doesn't disclose a single named component supplier the way this simplified list implies \u2014 Carl Zeiss SMT (optics) is the most publicly known one; the real supplier base is much broader. Capex trend not independently re-verified for this update \u2014 carried forward from prior research as still directionally 'rising' given continued High-NA capacity expansion.",
       "priceDates": [
-        "2026-08-18",
         "2026-08-19",
         "2026-08-20",
         "2026-08-21",
@@ -702,17 +701,18 @@
         "2026-12-18",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "financials": {
-        "marketCapUSD": 526099054592,
-        "peRatio": 33.963924,
+        "marketCapUSD": 518209568768,
+        "peRatio": 33.182133,
         "week52Low": 1061.07,
         "week52High": 1999.96,
-        "avgVolume": 1689942,
-        "currentVolume": 1059264,
+        "avgVolume": 1687949,
+        "currentVolume": 676226,
         "beta": 1.367,
-        "dividendYield": 0.66
+        "dividendYield": 0.69
       }
     },
     {
@@ -721,7 +721,6 @@
       "sector": "IDM / Foundry",
       "focus": "18A process, Intel Foundry external customers",
       "priceHistory": [
-        96.69,
         92.8,
         92.13,
         90.07,
@@ -810,9 +809,10 @@
         58.8,
         59.2,
         56.87,
-        58.0
+        58.0,
+        57.07
       ],
-      "change30d": -2.8,
+      "change30d": 4.1,
       "segmentRevenue": [
         {
           "segment": "Client Computing Group",
@@ -841,7 +841,6 @@
       },
       "researchNote": "FY2025 full-year (calendar year, ended Dec 2025), from Intel's FY2025 10-K: CCG $32,228M (60.7%), DCAI $16,919M (31.9%), of $53.1B total revenue \u2014 both directly sourced line items. Intel actually simplified its segment reporting in Q1 2025, folding the old Network & Edge (NEX) segment into CCG/DCAI, so there's no separate NEX line anymore; the remaining ~7.4% is a residual covering Mobileye, Intel Foundry's external revenue, and consolidation eliminations \u2014 not individually broken out in the 10-K. One concrete data point worth surfacing: Intel Foundry's external (non-Intel) customer revenue was just $307M in 2025, underscoring how early-stage that business still is despite the 18A narrative. 'Customers' (Microsoft, Amazon) are Intel Foundry's publicly announced 18A design customers, still pre-volume. R&D% (26.7%) is FY2025 R&D expense ($14.191B) / revenue \u2014 down from FY2024's ~31% as Intel's 2024-2025 restructuring cut R&D headcount and spend. Capex: this reverses what I reported last time \u2014 Intel cut gross capex hard through 2024-2025 (down to an ~$18B guide), but on its Q2 2026 earnings call (~July 23, 2026, days before this data was compiled) raised 2026 guidance to over $20B, citing surging AI-driven demand and growing confidence in the 14A node \u2014 a genuine, recent reversal, not an inconsistency in this data.",
       "priceDates": [
-        "2026-08-18",
         "2026-08-19",
         "2026-08-20",
         "2026-08-21",
@@ -930,14 +929,15 @@
         "2026-12-18",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "financials": {
-        "marketCapUSD": 308269973504,
+        "marketCapUSD": 303327051776,
         "week52Low": 35.82,
         "week52High": 142.35,
-        "avgVolume": 116949371,
-        "currentVolume": 63877111,
+        "avgVolume": 116033190,
+        "currentVolume": 39582188,
         "beta": 2.437,
         "dividendYield": 0.0
       }
@@ -976,7 +976,7 @@
         -4535.79,
         -4535.79,
         -4535.79,
-        -4535.79,
+        65.21,
         65.21,
         65.21,
         65.21,
@@ -1074,7 +1074,6 @@
       },
       "researchNote": "FLAGGED: divisional revenue percentages are as-reported in Samsung's FY2025 annual business report (DX 56.3%, DS 39%, SDC 8.9%, Harman 4.7%, of KRW 333.6 trillion total revenue) and sum to ~109% because Samsung doesn't eliminate intersegment sales (e.g. SDC selling displays to DX) in this disclosure \u2014 that's a genuine reporting quirk, not an error in this data. DS grew 17.2% YoY (memory/HBM-driven) versus DX's 7.5% YoY, hence DS's larger 2025 share vs 2024. Only the DS division is directly semiconductor-relevant to this tracker. R&D% (11.3%) is FY2025 company-wide R&D spend (KRW 37.7 trillion, a full-year record) / revenue (KRW 333.6 trillion). Capex 'rising' (HBM4 capacity, Taylor TX fab, 2nm GAA buildout) is well-supported by Samsung's own Q4 2025 commentary about record memory/HBM revenue, though a specific 2026 capex guidance figure wasn't independently verified \u2014 worth double-checking.",
       "priceDates": [
-        "2026-08-18",
         "2026-08-19",
         "2026-08-20",
         "2026-08-21",
@@ -1163,7 +1162,8 @@
         "2026-12-18",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "financials": {
         "marketCapUSD": 424642772992,
@@ -1181,7 +1181,6 @@
       "sector": "Fabless / Accelerators",
       "focus": "MI-series accelerators, chiplet packaging",
       "priceHistory": [
-        484.39,
         466.42,
         469.46,
         473.25,
@@ -1270,9 +1269,10 @@
         512.84,
         504.94,
         475.64,
-        487.62
+        487.62,
+        481.1
       ],
-      "change30d": 7.5,
+      "change30d": 16.4,
       "segmentRevenue": [
         {
           "segment": "Data Center",
@@ -1306,7 +1306,6 @@
       },
       "researchNote": "FY2025 full-year (calendar year, ended ~Dec 27, 2025), from AMD's FY2025 10-K: Data Center $16.6B, Client $10.6B, Gaming $3.9B, Embedded $3.5B, of $34.6B total revenue (up 34% YoY). AMD's own commentary groups Client+Gaming together ($14.6B combined), but I've kept them split to match the prior structure. R&D% is FY2025 R&D expense ($8.1B, up 25% YoY) / revenue = 23.4%. Capex 'rising' remains directional (AMD is fabless, so its own capex is small relative to revenue \u2014 mostly lab/test/IP infrastructure) rather than a specifically sourced guidance figure; flagged as lower confidence than the segment/R&D numbers.",
       "priceDates": [
-        "2026-08-18",
         "2026-08-19",
         "2026-08-20",
         "2026-08-21",
@@ -1395,15 +1394,16 @@
         "2026-12-18",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "financials": {
-        "marketCapUSD": 807043072000,
-        "peRatio": 104.192314,
+        "marketCapUSD": 796252045312,
+        "peRatio": 102.79915,
         "week52Low": 188.22,
         "week52High": 658.52,
-        "avgVolume": 30057815,
-        "currentVolume": 15608814,
+        "avgVolume": 29924923,
+        "currentVolume": 9151990,
         "beta": 2.573,
         "dividendYield": 0.0
       }
@@ -1414,7 +1414,6 @@
       "sector": "Memory",
       "focus": "HBM, DDR5, capex expansion",
       "priceHistory": [
-        940.61,
         936.96,
         974.18,
         966.63,
@@ -1503,9 +1502,10 @@
         806.37,
         800.0,
         773.92,
-        771.03
+        771.03,
+        760.19
       ],
-      "change30d": 8.9,
+      "change30d": 20.7,
       "segmentRevenue": [
         {
           "segment": "CMBU (Cloud Memory / HBM)",
@@ -1538,7 +1538,6 @@
       },
       "researchNote": "FY2025 = fiscal year ended August 28, 2025 (Micron's fiscal year ends in late August/early September, not December). Segment split ($13,524M / $11,859M / $7,229M / $4,753M of $37,378M total, up ~49% YoY) uses Micron's NEW business-unit structure (CMBU/CDBU/MCBU/AEBU), introduced in Q4 FY2025 \u2014 this replaces the old CNBU/MBU/SBU/EBU names used previously, and Micron retrospectively restated prior periods rather than keeping the old structure comparable. R&D% (10.2%) is ESTIMATED, not a directly confirmed dollar figure: I could only source an '+11% YoY' R&D growth commentary off FY2024's $3.43B base (\u2248$3.81B \u00f7 $37.4B) \u2014 flag this one for verification against the actual FY2025 10-K income statement. Capex 'rising' is emphatically confirmed and dramatic: FY2026 capex guidance has been raised twice this year, from ~$18B to $20B to ~$27B, specifically to fund HBM4 capacity \u2014 management says 2026 HBM supply is already fully booked.",
       "priceDates": [
-        "2026-08-18",
         "2026-08-19",
         "2026-08-20",
         "2026-08-21",
@@ -1627,17 +1626,18 @@
         "2026-12-18",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "financials": {
-        "marketCapUSD": 871769047040,
-        "peRatio": 6.9549885,
+        "marketCapUSD": 859512700928,
+        "peRatio": 6.8572073,
         "week52Low": 278.5,
         "week52High": 1255.0,
-        "avgVolume": 33602566,
-        "currentVolume": 23255009,
+        "avgVolume": 33520665,
+        "currentVolume": 15601336,
         "beta": 2.46,
-        "dividendYield": 0.07
+        "dividendYield": 0.08
       }
     },
     {
@@ -1646,7 +1646,6 @@
       "sector": "Equipment",
       "focus": "Deposition/etch tools for GAA transition",
       "priceHistory": [
-        513.01,
         494.89,
         495.46,
         491.58,
@@ -1735,9 +1734,10 @@
         328.26,
         317.75,
         299.95,
-        302.12
+        302.12,
+        297.52
       ],
-      "change30d": -12.9,
+      "change30d": -8.1,
       "segmentRevenue": [
         {
           "segment": "Semiconductor Systems",
@@ -1765,7 +1765,6 @@
       },
       "researchNote": "FY2025 = fiscal year ended October 26, 2025 (Applied Materials' fiscal year ends in late October, not December). Segment split ($20.8B / $6.4B / $1.06B of $28.37B total, up 4% YoY) is confirmed from Applied Materials' FY2025 earnings release. R&D% (12.2%) is ESTIMATED, not a directly confirmed full-year dollar figure: I could only source a '10% YoY R&D growth' commentary from Q4 FY2025 earnings, applied to FY2024's $3.233B base (\u2248$3.56B \u00f7 $28.37B) \u2014 flag this one for verification against the actual FY2025 10-K income statement. Capex 'rising' remains directional (EPIC collaborative R&D facility expansion in Sunnyvale) rather than a specifically sourced guidance figure \u2014 flagged as lower confidence. Suppliers left empty: unlike the fabs/hyperscalers in this dataset, Applied Materials doesn't publicly concentrate its component supply chain into a small number of named suppliers.",
       "priceDates": [
-        "2026-08-18",
         "2026-08-19",
         "2026-08-20",
         "2026-08-21",
@@ -1854,17 +1853,18 @@
         "2026-12-18",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "financials": {
-        "marketCapUSD": 237806977024,
-        "peRatio": 24.111732,
+        "marketCapUSD": 234186178560,
+        "peRatio": 23.575277,
         "week52Low": 255.96,
         "week52High": 739.67,
-        "avgVolume": 7767957,
-        "currentVolume": 5452547,
+        "avgVolume": 7725093,
+        "currentVolume": 2477731,
         "beta": 1.711,
-        "dividendYield": 0.65
+        "dividendYield": 0.71
       }
     }
   ]
