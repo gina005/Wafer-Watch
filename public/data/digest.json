@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-27T12:53:52.613752+00:00",
+  "generated_at": "2026-12-27T21:59:24.515417+00:00",
   "note": "Live data from scripts/build_digest.py",
   "weekly_summary": "This week's coverage skewed toward fabrication news, with Nvidia, SK Hynix, TSMC appearing most frequently across 200 tracked articles.",
   "category_counts": [
     {
       "category": "Fabrication",
-      "count": 124
+      "count": 123
     },
     {
       "category": "Policy",
-      "count": 33
+      "count": 35
     },
     {
       "category": "Chip Design",
-      "count": 23
+      "count": 25
     },
     {
       "category": "Supply Chain",
@@ -21,7 +21,7 @@
     },
     {
       "category": "EDA",
-      "count": 4
+      "count": 1
     },
     {
       "category": "M&A",
@@ -31,38 +31,34 @@
   "company_mentions": [
     {
       "company": "Nvidia",
-      "count": 18
+      "count": 21
     },
     {
       "company": "SK Hynix",
-      "count": 13
+      "count": 14
     },
     {
       "company": "TSMC",
-      "count": 11
+      "count": 10
     },
     {
       "company": "Samsung",
-      "count": 11
+      "count": 9
     },
     {
       "company": "AMD",
-      "count": 5
+      "count": 6
     },
     {
       "company": "Intel",
       "count": 2
     },
     {
-      "company": "ASML",
-      "count": 2
+      "company": "Applied Materials",
+      "count": 1
     }
   ],
   "sentiment_trend": [
-    {
-      "week": "Dec 26",
-      "score": 0.06
-    },
     {
       "week": "Dec 26",
       "score": 0.07
@@ -74,33 +70,37 @@
     {
       "week": "Dec 27",
       "score": 0.05
+    },
+    {
+      "week": "Dec 27",
+      "score": 0.07
     }
   ],
   "sentiment_by_category": [
     {
       "category": "Fabrication",
-      "score": 0.06,
-      "count": 124
+      "score": 0.07,
+      "count": 123
     },
     {
       "category": "Policy",
-      "score": 0.06,
-      "count": 33
+      "score": 0.09,
+      "count": 35
     },
     {
       "category": "Chip Design",
       "score": 0.0,
-      "count": 23
+      "count": 25
     },
     {
       "category": "Supply Chain",
-      "score": -0.07,
+      "score": 0.07,
       "count": 15
     },
     {
       "category": "EDA",
-      "score": 0.25,
-      "count": 4
+      "score": 0.0,
+      "count": 1
     },
     {
       "category": "M&A",
