@@ -1,23 +1,23 @@
 {
-  "generated_at": "2027-01-01T06:01:27.265326+00:00",
+  "generated_at": "2027-01-01T19:38:00.416849+00:00",
   "note": "Live data from scripts/build_digest.py",
-  "weekly_summary": "This week's coverage skewed toward fabrication news, with TSMC, Intel, Nvidia appearing most frequently across 200 tracked articles.",
+  "weekly_summary": "This week's coverage skewed toward fabrication news, with TSMC, Nvidia, AMD appearing most frequently across 200 tracked articles.",
   "category_counts": [
     {
       "category": "Fabrication",
-      "count": 152
+      "count": 141
     },
     {
       "category": "Chip Design",
-      "count": 21
+      "count": 26
     },
     {
       "category": "Policy",
-      "count": 13
+      "count": 18
     },
     {
       "category": "Supply Chain",
-      "count": 11
+      "count": 12
     },
     {
       "category": "M&A",
@@ -30,35 +30,31 @@
       "count": 18
     },
     {
-      "company": "Intel",
-      "count": 8
-    },
-    {
       "company": "Nvidia",
-      "count": 7
-    },
-    {
-      "company": "SK Hynix",
-      "count": 4
+      "count": 5
     },
     {
       "company": "AMD",
+      "count": 5
+    },
+    {
+      "company": "Analog Devices",
       "count": 4
     },
     {
-      "company": "Samsung",
-      "count": 3
+      "company": "Intel",
+      "count": 4
     },
     {
-      "company": "ASML",
-      "count": 3
+      "company": "SK Hynix",
+      "count": 2
+    },
+    {
+      "company": "Samsung",
+      "count": 2
     }
   ],
   "sentiment_trend": [
-    {
-      "week": "Dec 31",
-      "score": 0.07
-    },
     {
       "week": "Dec 31",
       "score": 0.15
@@ -70,28 +66,32 @@
     {
       "week": "Jan 01",
       "score": 0.12
+    },
+    {
+      "week": "Jan 01",
+      "score": 0.1
     }
   ],
   "sentiment_by_category": [
     {
       "category": "Fabrication",
-      "score": 0.12,
-      "count": 152
+      "score": 0.13,
+      "count": 141
     },
     {
       "category": "Chip Design",
-      "score": 0.14,
-      "count": 21
+      "score": 0.08,
+      "count": 26
     },
     {
       "category": "Policy",
-      "score": -0.08,
-      "count": 13
+      "score": 0.0,
+      "count": 18
     },
     {
       "category": "Supply Chain",
-      "score": 0.09,
-      "count": 11
+      "score": -0.17,
+      "count": 12
     },
     {
       "category": "M&A",
