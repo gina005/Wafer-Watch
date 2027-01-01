@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-31T23:18:22.648987+00:00",
+  "generated_at": "2027-01-01T06:01:27.265326+00:00",
   "note": "Live data from scripts/build_digest.py",
   "weekly_summary": "This week's coverage skewed toward fabrication news, with TSMC, Intel, Nvidia appearing most frequently across 200 tracked articles.",
   "category_counts": [
     {
       "category": "Fabrication",
-      "count": 150
+      "count": 152
     },
     {
       "category": "Chip Design",
-      "count": 20
+      "count": 21
     },
     {
       "category": "Policy",
-      "count": 14
+      "count": 13
     },
     {
       "category": "Supply Chain",
-      "count": 13
+      "count": 11
     },
     {
       "category": "M&A",
@@ -31,18 +31,14 @@
     },
     {
       "company": "Intel",
-      "count": 9
-    },
-    {
-      "company": "Nvidia",
       "count": 8
     },
     {
-      "company": "SK Hynix",
-      "count": 5
+      "company": "Nvidia",
+      "count": 7
     },
     {
-      "company": "ASML",
+      "company": "SK Hynix",
       "count": 4
     },
     {
@@ -52,13 +48,13 @@
     {
       "company": "Samsung",
       "count": 3
+    },
+    {
+      "company": "ASML",
+      "count": 3
     }
   ],
   "sentiment_trend": [
-    {
-      "week": "Dec 30",
-      "score": 0.07
-    },
     {
       "week": "Dec 31",
       "score": 0.07
@@ -70,28 +66,32 @@
     {
       "week": "Dec 31",
       "score": 0.13
+    },
+    {
+      "week": "Jan 01",
+      "score": 0.12
     }
   ],
   "sentiment_by_category": [
     {
       "category": "Fabrication",
-      "score": 0.13,
-      "count": 150
+      "score": 0.12,
+      "count": 152
     },
     {
       "category": "Chip Design",
-      "score": 0.15,
-      "count": 20
+      "score": 0.14,
+      "count": 21
     },
     {
       "category": "Policy",
-      "score": -0.07,
-      "count": 14
+      "score": -0.08,
+      "count": 13
     },
     {
       "category": "Supply Chain",
-      "score": 0.15,
-      "count": 13
+      "score": 0.09,
+      "count": 11
     },
     {
       "category": "M&A",
